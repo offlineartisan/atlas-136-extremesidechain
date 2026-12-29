@@ -1,10 +1,16 @@
 # atlas-136-extremesidechain
 
-Sidechain effect that literally ring-modulates two signals together instead of ducking
+**Cross product** · Apply multiband ring modulation and recovery.
+
+![Atlas 136 Cross product CLAP editor with Carrier, Ratio, Clip and Blend controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [KaixoCode/ExtremeSidechain](https://github.com/KaixoCode/ExtremeSidechain) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Sidechain effect that literally ring-modulates two signals together instead of ducking
 
 ## Download (Linux & macOS CLAP)
 
